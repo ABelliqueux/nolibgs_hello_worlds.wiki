@@ -1,1 +1,0 @@
-This page is meant to centralize the various README files you can find in the examples folder.
