@@ -1,4 +1,6 @@
 
+**THE INFORMATIONS ON THIS PAGE ARE OBSOLETE. THIS PAGE EXISTS ONLY FOR ARCHIVING PURPOSE. CHECK THE PROJECT README FOR UP TO DATE INFORMATIONS.**
+
 #### MacOS
   * On MacOs, a brew installation script can be found [here.](https://github.com/grumpycoders/pcsx-redux#macos)  
 #### Windows 10  
