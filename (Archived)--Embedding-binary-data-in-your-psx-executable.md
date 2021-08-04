@@ -1,3 +1,5 @@
+**THE INFORMATIONS ON THIS PAGE MIGHT BE OBSOLETE. THIS PAGE EXISTS ONLY FOR ARCHIVING PURPOSE. CHECK THE PROJECT README FOR UP TO DATE INFORMATIONS.**
+
 ## Embedding binary data in a ps-exe
 
 So, if you don't know it yet, the fun in PSX development is to be able to upload your exes on real hardware with a USB/Serial cable.
