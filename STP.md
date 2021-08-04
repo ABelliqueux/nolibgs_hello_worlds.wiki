@@ -1,3 +1,10 @@
+# STR : Semi-Transparency
+
+## Code example 
+
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_poly_stp  
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_cubetex_stp  
+
 ![Hello_stp](https://wiki.arthus.net/assets/hello-stp.png)
 
 # STP : Semi-Transparency usage

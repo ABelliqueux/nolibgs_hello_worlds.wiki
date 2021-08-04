@@ -1,4 +1,10 @@
-# TIM files
+# TIM file format
+
+## Code example 
+
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_sprt  
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_poly_ft    
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_poly_gt    
 
 Standard bitmap images that can be transferred directly to the PSX VRAM.
 

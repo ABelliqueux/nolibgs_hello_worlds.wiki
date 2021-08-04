@@ -1,3 +1,9 @@
+# XA file format
+
+## Code example 
+
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_xa  
+
 ##  XA playback
 
 You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to generate a PSX disk image.
@@ -13,20 +19,6 @@ xainterleave 1 xa/interleave8.txt xa/inter8.xa
 ```
 
 Alternatively, you can use the windows tool [`MC32.EXE`](https://psx.arthus.net/tools/pimp-psx.zip) to interleave several PSX media files.
-
-### Compile
-
-This will compile and build an iso image :
-
-```bash
-make
-```
-
-### Clean directory
-
-```bash
-make cleansub
-```
 
 ## Encoding to XA 
 

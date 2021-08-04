@@ -1,4 +1,9 @@
-# VAG files
+# VAG file format
+
+## Code examples
+
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_vag    
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_multivag  
 
 > VAG is the PlayStation single waveform data format for ADPCM-encoded data of sampled sounds, such as
 piano sounds, explosions, and music. The typical extension in DOS is “.VAG”.

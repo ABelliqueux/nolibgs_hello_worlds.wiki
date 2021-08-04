@@ -1,21 +1,13 @@
-This example will play a fullscreen STR file and is as straightforward as possible. If you need more advanced control other the display size and position, see the [STR playback library](https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_str#str-playback-library) section.
+# STR file format
 
-## Compiling
+## Code example 
 
-You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to generate a PSX disk image.
-Typing 
-```bash
-make
-```
-in a terminal will compile and generate the bin/cue files.  
-
-Typing
-```bash
-make cleansub
-``` 
-will clean the current directory.
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_str  
 
 ## STR playback library
+
+This example will play a fullscreen STR file and is as straightforward as possible.  
+If you need more advanced control other the display size and position, see the [STR playback library](https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_str#str-playback-library) section.
 
 @Lameguy64 has spent some time making a STR playback library that's easily included in a project :
 

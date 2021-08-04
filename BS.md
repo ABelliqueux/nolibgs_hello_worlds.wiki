@@ -1,18 +1,8 @@
-# Loading a BS still image
+# BS file format
 
-You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to generate a PSX disk image.
+## Code example 
 
-## Compile
-
-```bash
-make all
-```
-
-## Clean directory
-
-```bash
-make cleansub
-```
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_bs  
 
 ## Converting a still image to BS
 

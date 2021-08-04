@@ -1,17 +1,8 @@
-## Compiling
+# CDDA playback
 
-You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to generate a PSX disk image.
-Typing 
-```bash
-make
-```
-in a terminal will compile and generate the bin/cue files.  
+## Code example 
 
-Typing
-```bash
-make cleansub
-``` 
-will clean the current directory
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_cdda  
 
 ##  Creating the disk image
 
