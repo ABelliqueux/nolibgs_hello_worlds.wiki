@@ -4,10 +4,20 @@
 
 https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_xa  
 
-##  XA playback
+##  XA tools
 
 You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to generate a PSX disk image.
 You also need [`psxavenc` and `xainterleave`](https://github.com/ABelliqueux/candyk-psx/tree/master/toolsrc/).
+
+## WAV creation
+
+Use ffmpeg to create a 16-bit ADPCM mono WAV file - change -ar to reduce filesize (and quality)
+
+```bash
+$ ffmpeg -i input.mp3 -acodec pcm_s16le -ac 1 -ar 44100 output.wav
+```
+
+You can use Audacity to edit sound.
 
 ### Generate interleaved XA file
 
