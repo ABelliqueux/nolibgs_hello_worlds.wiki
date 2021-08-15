@@ -99,6 +99,20 @@ sectors type file    xa_file number (0-255) xa_channel number (0-31)
 
 The format seems to correspond to the [entry_t struct](https://github.com/ABelliqueux/candyk-psx/blob/db71929903cc09398f5efc23973f9e136d123bbb/toolsrc/xainterleave/xainterleave.c#L35).
 
+## Empty manifest ?
+
+The [laconic error](https://github.com/ABelliqueux/candyk-psx/blob/master/toolsrc/xainterleave/xainterleave.c#L107) message you can get if something is amiss in your manifest file is not very helpful.  
+**If you encounter it, check the path to your xa files in the manifest file is correct** e.g :
+Using :  
+```
+1 xa bar/foo.xa 1 0
+```  
+instead of :  
+```
+1 xa foo.xa 1 0
+```  
+can result in an `Empty manifest ?` error message.  
+
 ## mkpsxiso
 
 You can use the following syntax to include your XA file in the CD image :
