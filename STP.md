@@ -69,5 +69,5 @@ img2tim -b -bpp 8 -tindex 0 -org 640 256 -plt 0 481 -o stpOnColIndex.tim av8.png
 
 ## Black transparency work-around
 
-Using a pseudo-black color with one of the channels value to 10, i.e : `255,255,10` can be done so you dont have to set the STP bit on full black.  
+Using a pseudo-black color with one of the channels value to 10, i.e : `0,0,10` can be done so you dont have to set the STP bit on full black.  
 This allows you to keep the pseudo-black opaque when using `SetSemiTrans()`.
