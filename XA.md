@@ -82,7 +82,7 @@ See here for more details : https://github.com/ABelliqueux/nolibgs_hello_worlds/
 
 ## Interleaving and cd-rom speed
 
-The CD-rom speed for XA playbakc is dependent on the number of interleavde channels in the XA file.
+The PSX CD-rom speed for XA playbakc is dependent on the number of interleavde channels in the XA file.
 
 If using 4 channels, you need to use cd rom speed x1.  
 
