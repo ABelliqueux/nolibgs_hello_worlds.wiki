@@ -13,9 +13,9 @@ You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to gene
 
 ### Candy SDK tools
 
-You also need [`psxavenc` and `xainterleave`](https://github.com/ABelliqueux/candyk-psx/tree/master/toolsrc/).
+You also need [`psxavenc` and `xainterleave`](https://github.com/ABelliqueux/candyk-psx/tree/master/toolsrc/).  
 
-Windows 32bits pre-built binaries are available here :  [http://psx.arthus.net/sdk/candyk-psx-tools-win.zip](http://psx.arthus.net/sdk/candyk-psx-tools-win.zip)
+Windows 32bits pre-built binaries are available here :  [http://psx.arthus.net/sdk/candyk-psx-tools-win.zip](http://psx.arthus.net/sdk/candyk-psx-tools-win.zip)  
 
 ## WAV creation
 
@@ -80,6 +80,27 @@ You can use [`MC32.EXE`](https://psx.arthus.net/tools/pimp-psx.zip) or [`xainter
 
 See here for more details : https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_multi_xa  
 
+## Interleaving and cd-rom speed
+
+The CD-rom speed for XA playbakc is dependent on the number of interleavde channels in the XA file.
+
+If using 4 channels, you need to use cd rom speed x1.  
+
+If using 8 channels, you need to use cd rom speed x2.  
+
+Setting the CD-rom speed in PsyQ is accomplished with `CDcontrol()` :
+
+```c
+// Set 1x speed
+param[0] = CdlModeRT|CdlModeSF|CdlModeSize1;
+CdControlB(CdlSetmode, param, 0);
+// Set 2x speed using CdlModeSpeed flag
+param[0] = CdlModeSpeed|CdlModeRT|CdlModeSF|CdlModeSize1;
+CdControlB(CdlSetmode, param, 0);
+```
+
+See [http://psx.arthus.net/sdk/Psy-Q/DOCS/LibRef47.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/LibRef47.pdf), p.677 for `CDcontrol()` 's documentation.
+
 ## xainterleave usage
 
 `xainterleave <mode> <in.txt> <out.raw>`
@@ -97,7 +118,7 @@ Example for 1 music file, to be played at 1x CD speed (4 channels):
 1 null
 ```
 
-Add 4 more 1 null lines for 2x (8 channels).
+Add 4 more 1 null lines for 2x cd speed (8 channels).
 
 ```
    1     xa  menu.xa        1                          0  
