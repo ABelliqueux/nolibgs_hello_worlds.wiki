@@ -5,10 +5,17 @@
 https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_xa  
 https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_multi_xa  
 
-##  XA tools
+## Needed tools
+
+### Mkpsxiso
 
 You need [mkpsxiso](https://github.com/Lameguy64/mkpsxiso) in your $PATH to generate a PSX disk image.
+
+### Candy SDK tools
+
 You also need [`psxavenc` and `xainterleave`](https://github.com/ABelliqueux/candyk-psx/tree/master/toolsrc/).
+
+Windows 32bits pre-built binaries are available here :  [http://psx.arthus.net/sdk/candyk-psx-tools-win.zip](http://psx.arthus.net/sdk/candyk-psx-tools-win.zip)
 
 ## WAV creation
 
