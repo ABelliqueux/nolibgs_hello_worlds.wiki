@@ -118,7 +118,20 @@ Example for 1 music file, to be played at 1x CD speed (4 channels):
 1 null
 ```
 
-Add 4 more 1 null lines for 2x cd speed (8 channels).
+Add 4 more lines for 2x cd speed (8 channels), i.e :
+
+```
+1 xa test.xa 1 0
+1 null
+1 null
+1 null
+1 null
+1 null
+1 null
+1 null
+```
+
+where the content of each line is :
 
 ```
    1     xa  menu.xa        1                          0  
