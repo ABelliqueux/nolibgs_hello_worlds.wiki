@@ -67,6 +67,10 @@ Custom: Size in sectors or (2048 * sector number) bytes, Variable frame size
 
 ![MC32 bs conversion](https://wiki.arthus.net/assets/mc32-bs-conv.png)
 
+#### Using the Command line
+
+`mc32.exe` can be used from the command line with scripts. See here for more details ; [https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/STR#via-the-command-line](https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/STR#via-the-command-line)
+
 ## Sources & Refs
 
 img2tim : https://github.com/Lameguy64/img2tim  

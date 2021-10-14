@@ -44,7 +44,7 @@ xainterleave 1 xa/interleave4.txt xa/inter4.xa
 xainterleave 1 xa/interleave8.txt xa/inter8.xa
 ```
 
-Alternatively, you can use the windows tool [`MC32.EXE`](https://psx.arthus.net/tools/pimp-psx.zip) to interleave several PSX media files.
+Alternatively, you can use the windows tool [`MC32.EXE`](https://psx.arthus.net/tools/pimp-psx.zip) to interleave several PSX media files. See [here](https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/STR#via-the-graphic-interface) for more detail on its usage.
 
 ## Encoding to XA 
 
