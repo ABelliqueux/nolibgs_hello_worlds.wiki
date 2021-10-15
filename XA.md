@@ -172,6 +172,8 @@ See here for more details : https://github.com/Lameguy64/mkpsxiso/blob/c44b78e37
 
 ## More
 
+MC32 manual has lots of information about the various encoding/interleaving settings : [http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf), p.14 to 58
+
 XA tutorial : http://psx.arthus.net/code/XA/XATUT.pdf  
 
 Full XAtut archive : http://psx.arthus.net/code/XA/xatut.zip  - https://web.archive.org/web/20060316213726/http://dev.paradogs.com/bin/docs/xatut.zip

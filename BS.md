@@ -73,6 +73,8 @@ Custom: Size in sectors or (2048 * sector number) bytes, Variable frame size
 
 ## Sources & Refs
 
+MC32 manual: [http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf), p.14 to 58
+
 img2tim : https://github.com/Lameguy64/img2tim  
 MC32 : http://psx.arthus.net/tools/pimp-psx.zip  
 

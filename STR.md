@@ -77,7 +77,7 @@ Avi2strMdecAv(
     15fps,                 # Frame rate
     1,                     # Number of channels
     2,                     # MDEC version
-    TRUE,                 # LeapSector
+    FALSE,                 # LeapSector (TRUE if source is video capture (59.94fps), FALSE if CG video (60FPS))
     37.8KHz,               # Frequency of Sound
     Stereo                 # Stereo or Mono
 );
@@ -90,7 +90,7 @@ MakeAv(
     x2,                   # CD-ROM speed
     15fps,                # Frame rate
     1,                    # Number of channels
-    TRUE,                 # LeapSector
+    FALSE,                # LeapSector (TRUE if source is video capture (59.94fps), FALSE if CG video (60FPS))
     FALSE,                # ver1.98 compatible leap sector
     37.8KHz,              # Frequency of Sound
     Stereo                # Stereo or Mono
@@ -106,6 +106,8 @@ mc32.exe -s myscript.scr
 ```
 
 See here for a full reference of the scripting language : [https://psx.arthus.net/sdk/Psy-Q/DOCS/MC32.SCR](https://psx.arthus.net/sdk/Psy-Q/DOCS/MC32.SCR)  
+
+MC32 manual has lots of information about the various encoding/interleaving settings : [http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf), p.14 to 58  
 
 #### MC32.EXE crashes
 
@@ -128,6 +130,8 @@ ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read
 Alternatively, open the STR file in `MC32.exe` and look at the bottom left of the window.
 
 ### Tools & Refs
+
+MC32 manual: [http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf), p.14 to 58
 
 MC32 : http://psx.arthus.net/tools/pimp-psx.zip  
 STR converter : http://psx.arthus.net/tools/str_converter.rar  
