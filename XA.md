@@ -101,6 +101,12 @@ CdControlB(CdlSetmode, param, 0);
 
 See [http://psx.arthus.net/sdk/Psy-Q/DOCS/LibRef47.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/LibRef47.pdf), p.677 for `CDcontrol()` 's documentation.
 
+## MC32 usage
+
+You can read the full manual here : [http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf](http://psx.arthus.net/sdk/Psy-Q/DOCS/Devrefs/Dataconv.pdf), p.14 to 58  
+
+`mc32.exe` can also be used from the command line with scripts. See here for more details ; [https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/STR#via-the-command-line](https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/STR#via-the-command-line)  
+
 ## xainterleave usage
 
 `xainterleave <mode> <in.txt> <out.raw>`
