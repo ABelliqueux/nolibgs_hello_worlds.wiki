@@ -6,6 +6,8 @@ https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_bs
 
 ## Converting a still image to BS
 
+Note that your image's width and height must be multiples of 16, as the size of a MDEC decoded macroblock is 16x16.
+
 `MC32` can convert these formats to BS : TIM, RGB, YUV.
 
 ### Image > TIM with img2tim

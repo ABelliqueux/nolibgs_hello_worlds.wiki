@@ -19,6 +19,10 @@ Mirror : http://psx.arthus.net/code/strplay.7z
 
 ## Converting to AVI
 
+### Video dimensions
+
+Note that your video's width and height must be multiples of 16, as the size of a MDEC decoded macroblock is 16x16.
+
 You need `AVI file 320x240, 15 fps, 24-bit color, Stereo 16-bit sound @ 44100 Hz`.  
 
 ```
