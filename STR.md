@@ -4,6 +4,8 @@
 
 https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_str  
 
+https://github.com/ABelliqueux/nolibgs_hello_worlds/tree/main/hello_strplay  
+
 ## STR playback library
 
 This example will play a fullscreen STR file and is as straightforward as possible.  
