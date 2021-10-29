@@ -75,3 +75,9 @@ img2tim -b -bpp 8 -tindex 0 -org 640 256 -plt 0 481 -o stpOnColIndex.tim av8.png
 
 Using a pseudo-black color with one of the channels value to 10, i.e : `0,0,10` can be done so you dont have to set the STP bit on full black.  
 This allows you to keep the pseudo-black opaque when using `SetSemiTrans()`.
+
+## Bonus links
+
+A case study of TR1/2 transparency usage to create pseudo-reflections on PSX :  
+part 1 - study :  [https://wiki.arthus.net/?tr2_not_shaders-follow_up](https://wiki.arthus.net/?tr2_not_shaders-follow_up)  
+part 2 - re-creation : [https://wiki.arthus.net/?tr2_not_shaders](https://wiki.arthus.net/?tr2_not_shaders)  
